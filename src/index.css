@@ -1,0 +1,103 @@
+/* FULL PROFESSIONAL UI */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #eef3f8;
+}
+
+/* LAYOUT */
+.app {
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #0b3c5d;
+  color: white;
+  height: 100vh;
+  padding: 1rem;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.sidebar button {
+  width: 100%;
+  margin-bottom: 10px;
+  background: #145374;
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.header {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* CONTENT */
+.container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125ea2;
+}
+
+/* PROGRESS BAR */
+.progress {
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 12px;
+  background: #4caf50;
+}
+
+/* FORMS */
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
